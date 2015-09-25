@@ -205,3 +205,6 @@ ro.sys.fw.bservice_age=5000
 
 #save memory property for camera daemon
 cameradaemon.SaveMemAtBoot=1
+
+#Enable delay service restart
+ro.am.reschedule_service=true
