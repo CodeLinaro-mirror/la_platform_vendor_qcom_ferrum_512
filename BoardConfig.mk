@@ -39,8 +39,7 @@ MALLOC_IMPL := dlmalloc
 TARGET_LEAN := true
 
 #Disable NFC
-TARGET_USES_QCA_NFC := false
-TARGET_ENABLE_SMARTCARD_SERVICE := false
+TARGET_USES_NQ_NFC := false
 
 #Disable SVA listen app
 AUDIO_FEATURE_ENABLED_LISTEN := false
