@@ -34,3 +34,4 @@ TARGET_USES_16BPPSURFACE_FOR_OPAQUE := true
 
 #Enables some memory savings.
 TARGET_LEAN := true
+TARGET_USES_QCA_NFC := false
