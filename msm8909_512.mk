@@ -1,6 +1,11 @@
 $(call inherit-product, frameworks/native/build/phone-hdpi-512-dalvik-heap.mk)
 $(call inherit-product, device/qcom/msm8909/msm8909.mk)
 
+#Override media_codecs.xml for msm8909_512 non c2k build
+ifeq ($(TARGET_ENABLE_QC_AV_ENHANCEMENTS), true)
+PRODUCT_COPY_FILES += device/qcom/msm8909_512/media/media_codecs_8909_512.xml:system/etc/media_codecs.xml
+endif
+
 #QTIC flag
 -include $(QCPATH)/common/config/qtic-config.mk
 
