@@ -12,6 +12,10 @@ PRODUCT_COPY_FILES += device/qcom/msm8909_512/media/media_profiles_8909_512.xml:
 endif
 
 $(call inherit-product, frameworks/native/build/phone-hdpi-512-dalvik-heap.mk)
+
+PRODUCT_COPY_FILES += \
+       device/qcom/msm8909_512/mixer_paths_skuc.xml:system/etc/mixer_paths_skuc.xml
+
 $(call inherit-product, device/qcom/msm8909/msm8909.mk)
 
 #QTIC flag
