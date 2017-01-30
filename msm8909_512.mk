@@ -26,3 +26,5 @@ PRODUCT_PACKAGES += init.qti.carrier.rc
 
 PRODUCT_NAME := msm8909_512
 PRODUCT_DEVICE := msm8909_512
+
+PRODUCT_LOCALES += hi_IN bn_IN ml_IN mr_IN ta_IN te_IN kn_IN gu_IN pa_IN ur_IN or_IN as_IN ks_IN
