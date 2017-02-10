@@ -28,6 +28,7 @@ PRODUCT_PACKAGES += init.qti.carrier.rc
 
 PRODUCT_NAME := msm8909_512
 PRODUCT_DEVICE := msm8909_512
+MULTI_LANG_ENGINE := REVERIE
 
 PRODUCT_PACKAGE_OVERLAYS := $(QCPATH)/qrdplus/globalization/multi-language/res-overlay \
                             $(PRODUCT_PACKAGE_OVERLAYS)
