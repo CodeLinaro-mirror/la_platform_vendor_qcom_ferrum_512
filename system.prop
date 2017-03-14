@@ -204,4 +204,4 @@ ro.sys.fw.bservice_limit=5
 ro.sys.fw.bservice_age=5000
 
 #For keypad, the key repeat delay (aka inter key delay) is controlled here
-ro.sys.fw.key_repeat_delay=35
+ro.sys.fw.key_repeat_delay=40
