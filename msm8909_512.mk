@@ -33,4 +33,4 @@ MULTI_LANG_ENGINE := REVERIE
 PRODUCT_PACKAGE_OVERLAYS := $(QCPATH)/qrdplus/globalization/multi-language/res-overlay \
                             $(PRODUCT_PACKAGE_OVERLAYS)
 
-PRODUCT_LOCALES += hi_IN bn_IN ml_IN mr_IN ta_IN te_IN kn_IN gu_IN pa_IN ur_IN or_IN as_IN ks_IN
+PRODUCT_LOCALES += hi_IN bn_IN ml_IN mr_IN ta_IN te_IN kn_IN gu_IN pa_IN ur_IN or_IN as_IN ks_IN ne_NP sd_IN sa_IN doi_IN brx_IN mni_IN sat_IN kok_IN mai_IN
