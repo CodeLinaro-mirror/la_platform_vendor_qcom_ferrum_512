@@ -26,13 +26,12 @@ TARGET_USES_IMS := false
 #add suffix variable to uniquely identify the board
 TARGET_BOARD_SUFFIX := _512
 
-HAVE_SYNAPTICS_I2C_RMI4_FW_UPGRADE := true
 
 #Disable below Audio-features for 512 variant
 BOARD_SUPPORTS_SOUND_TRIGGER := false
 
 #Use dlmalloc instead of jemalloc for mallocs
-MALLOC_IMPL := dlmalloc
+#MALLOC_IMPL := dlmalloc
 
 #Enables some memory savings.
 TARGET_LEAN := true
@@ -44,4 +43,3 @@ TARGET_USES_NQ_NFC := false
 AUDIO_FEATURE_ENABLED_LISTEN := false
 BOARD_SUPPORTS_SOUND_TRIGGER := false
 
-BOARD_HAL_STATIC_LIBRARIES := libhealthd.msm
