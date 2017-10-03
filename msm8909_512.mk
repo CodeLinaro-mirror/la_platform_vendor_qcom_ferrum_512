@@ -6,3 +6,9 @@ $(call inherit-product, device/qcom/msm8909/msm8909.mk)
 
 PRODUCT_NAME := msm8909_512
 PRODUCT_DEVICE := msm8909_512
+
+PRODUCT_PROPERTY_OVERRIDES += \
+    dalvik.vm.heapgrowthlimit=96m \
+    dalvik.vm.heapsize=256m \
+    dalvik.vm.heapstartsize=8m \
+    dalvik.vm.heapmaxfree=8m
