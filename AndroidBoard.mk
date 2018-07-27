@@ -34,8 +34,13 @@ endif
 # Compile Linux Kernel
 #----------------------------------------------------------------------
 ifeq ($(KERNEL_DEFCONFIG),)
-    KERNEL_DEFCONFIG := msm8909-perf_defconfig
+    ifeq ($(TARGET_BUILD_VARIANT),user)
+      KERNEL_DEFCONFIG := msm8909-perf_defconfig
+    else
+      KERNEL_DEFCONFIG := msm8909_defconfig
+    endif
 endif
+
 
 include kernel/AndroidKernel.mk
 
