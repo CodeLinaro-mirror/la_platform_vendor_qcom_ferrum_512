@@ -61,9 +61,9 @@
     <ctl name="RX6 Digital Volume" value="84" />
     <ctl name="RX7 Digital Volume" value="84" />
     <ctl name="RX8 Digital Volume" value="84" />
-    <ctl name="ADC1 Volume" value="12" />
-    <ctl name="ADC2 Volume" value="12" />
-    <ctl name="ADC3 Volume" value="0" />
+    <ctl name="ADC1 Volume" value="8" />
+    <ctl name="ADC2 Volume" value="8" />
+    <ctl name="ADC3 Volume" value="8" />
     <ctl name="ADC4 Volume" value="0" />
     <ctl name="ADC5 Volume" value="12" />
     <ctl name="ADC6 Volume" value="12" />
@@ -1443,12 +1443,12 @@
         <ctl name="CDC_IF TX6 MUX" value="DEC6" />
         <ctl name="ADC MUX6" value="AMIC" />
         <ctl name="AMIC MUX6" value="ADC1" />
-        <ctl name="DEC6 Volume" value="84" />
+        <ctl name="ADC1 Volume" value="12" />
         <ctl name="AIF1_CAP Mixer I2S TX7" value="1" />
         <ctl name="CDC_IF TX7 MUX" value="DEC7" />
         <ctl name="ADC MUX7" value="AMIC" />
         <ctl name="AMIC MUX7" value="ADC3" />
-        <ctl name="DEC7 Volume" value="84" />
+        <ctl name="ADC3 Volume" value="12" />
     </path>
 
     <path name="adc2">
@@ -1456,7 +1456,7 @@
 	<ctl name="CDC_IF TX6 MUX" value="DEC6" />
 	<ctl name="ADC MUX6" value="AMIC" />
 	<ctl name="AMIC MUX6" value="ADC2" />
-	<ctl name="DEC6 Volume" value="84" />
+	<ctl name="ADC2 Volume" value="12" />
     </path>
 
     <!--Secondary Mic-->
@@ -1465,7 +1465,7 @@
         <ctl name="CDC_IF TX7 MUX" value="DEC7" />
         <ctl name="ADC MUX7" value="AMIC" />
         <ctl name="AMIC MUX7" value="ADC3" />
-        <ctl name="DEC7 Volume" value="84" />
+        <ctl name="ADC3 Volume" value="12" />
     </path>
 
     <!-- For Tasha, DMIC numbered from 0 to 5 -->
@@ -1710,7 +1710,6 @@
 
     <path name="voice-headset-mic">
         <path name="headset-mic" />
-        <ctl name="ADC2 Volume" value="12" />
     </path>
 
     <path name="speaker-and-headphones">
