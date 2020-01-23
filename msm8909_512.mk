@@ -16,6 +16,15 @@ $(call inherit-product, device/qcom/msm8909/msm8909.mk)
 -include $(QCPATH)/common/config/qtic-config.mk
 
 TARGET_KERNEL_VERSION := 4.9
+
+ifeq ($(wildcard kernel/msm-$(TARGET_KERNEL_VERSION)),)
+    KERNEL_TO_BUILD_ROOT_OFFSET := ../
+    TARGET_KERNEL_SOURCE := kernel
+else
+    KERNEL_TO_BUILD_ROOT_OFFSET := ../../
+    TARGET_KERNEL_SOURCE := kernel/msm-$(TARGET_KERNEL_VERSION)
+endif
+
 TARGET_ROARING_LIONUS := true
 
 PRODUCT_NAME := msm8909_512
