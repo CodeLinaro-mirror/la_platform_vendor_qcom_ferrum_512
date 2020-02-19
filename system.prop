@@ -141,9 +141,9 @@ voice.voip.conc.disabled=true
 rec.playback.conc.disabled=true
 
 #Set composition for USB
-persist.sys.usb.config=diag,adb
+persist.sys.usb.config=diag,serial_cdev,rmnet,adb
 #Set read only default composition for USB
-ro.sys.usb.default.config=diag,adb
+ro.sys.usb.default.config=diag,serial_cdev,rmnet,adb
 
 #property to enable user to access Google WFD settings
 persist.debug.wfd.enable=1
