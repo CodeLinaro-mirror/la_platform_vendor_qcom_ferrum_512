@@ -40,6 +40,9 @@ BOARD_SUPPORTS_SOUND_TRIGGER_CPU_AFFINITY_SET := false
 #Enable Sound trigger Multi stage feature
 AUDIO_FEATURE_ENABLED_SVA_MULTI_STAGE := false
 
+#Enable haptic playback feature
+AUDIO_FEATURE_ENABLED_HAPTIC := true
+
 #Use dlmalloc instead of jemalloc for mallocs
 MALLOC_IMPL := dlmalloc
 
