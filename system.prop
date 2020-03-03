@@ -70,6 +70,9 @@ vendor.video.disable.ubwc=1
 # system prop to disable split mode
 vendor.vidc.disable.split.mode=1
 
+#system prop for haptic audio playback
+vendor.audio.haptic_audio=true
+
 #
 # system props for the data modules
 #
