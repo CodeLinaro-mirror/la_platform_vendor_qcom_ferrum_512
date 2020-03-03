@@ -28,6 +28,9 @@ TARGET_BOARD_SUFFIX := _512
 
 HAVE_SYNAPTICS_I2C_RMI4_FW_UPGRADE := true
 
+#Enable haptic playback feature
+AUDIO_FEATURE_ENABLED_HAPTIC := true
+
 #Use dlmalloc instead of jemalloc for mallocs
 MALLOC_IMPL := dlmalloc
 

@@ -813,4 +813,8 @@
         <ctl name="MI2S_DL_HL Switch" value="1" />
     </path>
 
+    <path name="audio-haptic-playback">
+        <ctl name="PRI_MI2S_RX Audio Mixer MultiMedia30" value="1" />
+    </path>
+
 </mixer>
