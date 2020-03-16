@@ -1,4 +1,4 @@
-# Copyright (c) 2013-2014, 2018, The Linux Foundation. All rights reserved.
+# Copyright (c) 2013-2014, 2018, 2020, The Linux Foundation. All rights reserved.
 #
 # Redistribution and use in source and binary forms, with or without
 # modification, are permitted provided that the following conditions are
@@ -141,9 +141,21 @@ on charger
    setprop sys.usb.configfs 1
 
 on boot
-    insmod /system/lib/modules/adsprpc.ko
     write /proc/sys/vm/swappiness 100
     setprop sys.usb.configfs 1
+    insmod /system/lib/modules/audio_q6_notifier.ko
+    insmod /system/lib/modules/audio_apr.ko
+    insmod /system/lib/modules/audio_adsp_loader.ko
+    write /sys/kernel/boot_adsp/boot 1
+    insmod /system/lib/modules/audio_q6.ko
+    insmod /system/lib/modules/audio_wcd_core.ko
+    insmod /system/lib/modules/audio_wcd9xxx.ko
+    insmod /system/lib/modules/audio_mbhc.ko
+    insmod /system/lib/modules/audio_stub.ko
+    insmod /system/lib/modules/audio_platform.ko
+    insmod /system/lib/modules/audio_digital_cdc.ko
+    insmod /system/lib/modules/audio_analog_cdc.ko
+    insmod /system/lib/modules/audio_machine_int_msm8909.ko
 
 service wcnss-service /system/bin/wcnss_service
     class late_start
