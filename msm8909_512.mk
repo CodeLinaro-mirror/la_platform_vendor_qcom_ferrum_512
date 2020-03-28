@@ -67,6 +67,3 @@ AUDIO_DLKM += audio_analog_cdc.ko
 AUDIO_DLKM += audio_machine_int_msm8909.ko
 
 PRODUCT_PACKAGES += $(AUDIO_DLKM)
-
-PRODUCT_SUPPORTS_VERITY := true
-PRODUCT_SYSTEM_VERITY_PARTITION := /dev/block/bootdevice/by-name/system
