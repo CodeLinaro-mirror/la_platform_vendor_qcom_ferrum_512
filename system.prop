@@ -43,6 +43,7 @@ persist.gralloc.cp.level3=1
 #lpa.decode=false
 #lpa.use-stagefright=true
 #persist.speaker.prot.enable=false
+ro.kaios.use_timerfd=true
 
 #
 # system props for the cne module
