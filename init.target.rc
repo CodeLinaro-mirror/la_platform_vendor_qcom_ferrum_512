@@ -152,6 +152,7 @@ on boot
     insmod /system/lib/modules/audio_apr.ko
     insmod /system/lib/modules/audio_adsp_loader.ko
     write /sys/kernel/boot_adsp/boot 1
+    chown root audio /sys/kernel/boot_adsp/boot
     insmod /system/lib/modules/audio_q6.ko
     insmod /system/lib/modules/audio_wcd_core.ko
     insmod /system/lib/modules/audio_wcd9xxx.ko
