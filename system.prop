@@ -72,6 +72,7 @@ vendor.vidc.disable.split.mode=1
 
 #system prop for haptic audio playback
 vendor.audio.haptic_audio=true
+vendor.audio.sys.init=false
 
 #system prop for haptic audio frequency
 vendor.audio.haptic_freq=157
