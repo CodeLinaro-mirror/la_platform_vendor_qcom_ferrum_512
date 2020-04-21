@@ -222,3 +222,8 @@ ro.sys.fw.bservice_age=5000
 
 #save memory property for camera daemon
 cameradaemon.SaveMemAtBoot=1
+
+ro.kaios.mtp.directory_node=/config/usb_gadget/g1/functions/mtp.gs0
+ro.kaios.ums.directory_node=/config/usb_gadget/g1/functions/mass_storage.0
+ro.kaios.usb.functions_node=/config/usb_gadget/g1/configs/b.1/strings/0x409/configuration
+ro.kaios.usb.state_node=/sys/class/android_usb/android0/state
