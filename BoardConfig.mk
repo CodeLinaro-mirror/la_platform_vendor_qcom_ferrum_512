@@ -52,3 +52,17 @@ TARGET_USES_IMS := true
 #fota
 TARGET_NEED_OEM_FOTA_META := true
 ADD_RADIO_FILES ?= true
+
+BOARD_VENDOR_KERNEL_MODULES := \
+	$(KERNEL_MODULES_OUT)/audio_apr.ko \
+	$(KERNEL_MODULES_OUT)/audio_wcd_core.ko \
+	$(KERNEL_MODULES_OUT)/audio_stub.ko \
+	$(KERNEL_MODULES_OUT)/audio_q6_notifier.ko \
+	$(KERNEL_MODULES_OUT)/audio_mbhc.ko \
+	$(KERNEL_MODULES_OUT)/audio_adsp_loader.ko \
+	$(KERNEL_MODULES_OUT)/audio_q6.ko \
+	$(KERNEL_MODULES_OUT)/audio_platform.ko \
+	$(KERNEL_MODULES_OUT)/audio_wcd9xxx.ko \
+	$(KERNEL_MODULES_OUT)/audio_digital_cdc.ko \
+	$(KERNEL_MODULES_OUT)/audio_analog_cdc.ko \
+	$(KERNEL_MODULES_OUT)/audio_machine_int_msm8909.ko

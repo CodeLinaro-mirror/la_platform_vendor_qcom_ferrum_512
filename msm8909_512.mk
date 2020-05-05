@@ -67,3 +67,6 @@ AUDIO_DLKM += audio_analog_cdc.ko
 AUDIO_DLKM += audio_machine_int_msm8909.ko
 
 PRODUCT_PACKAGES += $(AUDIO_DLKM)
+
+KERNEL_MODULES_INSTALL := dlkm
+KERNEL_MODULES_OUT := out/target/product/$(PRODUCT_NAME)/$(KERNEL_MODULES_INSTALL)/lib/modules
