@@ -75,6 +75,9 @@ vendor.vidc.disable.split.mode=1
 vendor.audio.haptic_audio=true
 vendor.audio.sys.init=false
 
+#system prop for percentage haptic amplitude
+vendor.audio.haptic_ampl=100
+
 #
 # system props for the data modules
 #
