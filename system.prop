@@ -78,6 +78,9 @@ vendor.audio.sys.init=false
 #system prop for haptic audio frequency
 vendor.audio.haptic_freq=157
 
+#system prop for percentage haptic amplitude
+vendor.audio.haptic_ampl=100
+
 #
 # system props for the data modules
 #
