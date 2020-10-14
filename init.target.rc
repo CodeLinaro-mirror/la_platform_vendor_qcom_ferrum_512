@@ -149,6 +149,7 @@ on charger
 on boot
     write /proc/sys/vm/swappiness 100
     setprop sys.usb.configfs 1
+    start rmt_storage
     insmod /system/lib/modules/audio_q6_notifier.ko
     insmod /system/lib/modules/audio_apr.ko
     insmod /system/lib/modules/audio_adsp_loader.ko
