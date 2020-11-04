@@ -657,6 +657,7 @@
     </path>
 
     <path name="voip-speaker">
+        <ctl name="RX3 Digital Volume" value="100" />
         <path name="speaker" />
     </path>
 
