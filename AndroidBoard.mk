@@ -37,7 +37,7 @@ ifeq ($(KERNEL_DEFCONFIG),)
     ifneq ($(filter user, $(TARGET_BUILD_VARIANT)),)
         KERNEL_DEFCONFIG := msm8909-perf_defconfig
     else
-        KERNEL_DEFCONFIG := msm8909_defconfig
+        KERNEL_DEFCONFIG := msm8909-perf_defconfig
     endif
 endif
 
